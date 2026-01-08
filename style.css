@@ -1,0 +1,115 @@
+
+        body {
+            margin: 0;
+        }
+        .header {
+            background-color:#004ead;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px;
+        }
+        .logo{
+            width: 100px;
+        }
+        .php {
+             background-color: #e93600;
+            border-radius: 15px;
+            padding: 5px 15px;
+            color: #ffffff;
+            border: none;
+        }
+        .logo {
+            width: 100px;
+        }
+
+        .btn { 
+            background-color:#ffffff;
+            border-radius: 15px;
+            padding: 5px 15px;
+            background-color:#e93600;
+            border: none;
+            color: #ffffff;
+            
+        }
+
+        .header-links a {
+            color: white;
+            padding: 5px 15px;
+            text-decoration: none;
+            border-radius: 15px;
+        }
+        .header-links button:hover {
+         background-color: #e93600;
+    }
+
+        .landing-page {
+            background-color: #004ead;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 50px;
+            color: #ffffff;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .landing-page-left-section {
+           width: 650px;
+        }
+
+        .landing-page-search input {
+            border-radius: 50px;
+            border: none;
+            outline: none;
+            height: 30px;
+            padding: 0 10px;
+        }
+
+        .landing-page-search button {
+            position: absolute;
+            left: 160px;
+            height: 30px;
+
+        }
+        .landing-page-img-container img {
+            border-radius: 20px;
+            width: 250px;
+        }
+
+        .trending-container {
+            padding: 25px 50px;
+        }
+
+        .trending-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .trending-header h1 {
+            margin-top: 0;
+        }
+        .trending-cards {
+            display: flex;
+            gap: 12px;
+        }
+        .card {
+            width: 300px;
+             background-color: #ffbebe;
+             border-radius: 20px;
+        }
+
+        .card .thumb {
+            border-radius: 20px 20px 0 0;
+            width: 300px;
+        }
+        .card-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 25px;
+           
+        }
+        .card-info img {
+            width: 50px;
+        }
